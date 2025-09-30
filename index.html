@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PharmaShelf - Drug Catalog</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #b3d9ff; /* pale baby blue */
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2a5d84;
+      margin-bottom: 10px;
+      font-family: "Century Gothic", sans-serif;
+      font-weight: bold;
+    }
+    .intro {
+      max-width: 800px;
+      margin: 0 auto 30px auto;
+      text-align: center;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .ascorbic {
+      background: #f6f4ff; /* pale pale lavender */
+    }
+    .calcium {
+      background: #f6f4ff; /* pale pale lavender */
+    }
+    .section h2 {
+      text-align: center;
+      color: #444;
+    }
+    .label {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .label img {
+      max-width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .item {
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 15px;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .item:hover {
+      transform: scale(1.05);
+      background: #ffe6e6; /* light red hover */
+    }
+    .item img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .drug-label {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>PharmaShelf - Drug Catalog</h1>
+
+  <!-- Intro Section -->
+  <div class="intro">
+    <h2>Welcome to PharmaShelf</h2>
+    <p style="font-size: 1.1em; line-height: 1.6; color: #444;">
+      At <strong>PharmaShelf</strong>, we proudly showcase pharmaceutical products prepared in our pharmacy lab.  
+      Our focus is on quality <strong>injections</strong>, including <strong>Ascorbic Acid</strong> and <strong>Calcium Gluconate</strong>.  
+      Browse through the catalog below to view our sample products and labels.
+    </p>
+  </div>
+
+  <!-- Ascorbic Acid Section -->
+  <div class="section ascorbic">
+    <h2>ASCORBIC ACID INJECTIONS</h2>
+    <div class="label">
+      <img src="Ascorbic acid label.png" alt="Ascorbic Acid Label">
+    </div>
+    <div class="grid">
+      <div class="item">
+        <img src="Ascorbic acid injection.jpeg" alt="Ascorbic Acid Injection">
+        <div class="drug-label">Ascorbic Acid Injection</div>
+      </div>
+      <div class="item">
+        <img src="Ascorbic acid injection 2.jpeg" alt="Ascorbic Acid Injection 2">
+        <div class="drug-label">Ascorbic Acid Injection</div>
+      </div>
+      <div class="item">
+        <img src="Ascorbic acid injection 3.webp" alt="Ascorbic Acid Injection 3">
+        <div class="drug-label">Ascorbic Acid Injection</div>
+      </div>
+      <div class="item">
+        <img src="Ascorbic acid injection 4.webp" alt="Ascorbic Acid Injection 4">
+        <div class="drug-label">Ascorbic Acid Injection</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Calcium Gluconate Section -->
+  <div class="section calcium">
+    <h2>CALCIUM GLUCONATE INJECTIONS</h2>
+    <div class="label">
+      <img src="Calcium gluconate label.png" alt="Calcium Gluconate Label">
+    </div>
+    <div class="grid">
+      <div class="item">
+        <img src="Calcium gluconate injection.webp" alt="Calcium Gluconate Injection">
+        <div class="drug-label">Calcium Gluconate Injection</div>
+      </div>
+      <div class="item">
+        <img src="Calcium gluconate injection 2.webp" alt="Calcium Gluconate Injection 2">
+        <div class="drug-label">Calcium Gluconate Injection</div>
+      </div>
+      <div class="item">
+        <img src="Calcium gluconate injection 3.jpeg" alt="Calcium Gluconate Injection 3">
+        <div class="drug-label">Calcium Gluconate Injection</div>
+      </div>
+      <div class="item">
+        <img src="Calcium gluconate injection 4.jpeg" alt="Calcium Gluconate Injection 4">
+        <div class="drug-label">Calcium Gluconate Injection</div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
